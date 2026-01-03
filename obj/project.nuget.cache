@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "dgSpecHash": "+PCVD2JCkQI=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\debie\\OneDrive\\Documents\\c#\\в работе\\dz\\dz1\\dz\\dz.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\debie\\.nuget\\packages\\windowsapicodepack-core\\1.1.1\\windowsapicodepack-core.1.1.1.nupkg.sha512",
+    "C:\\Users\\debie\\.nuget\\packages\\windowsapicodepack-shell\\1.1.1\\windowsapicodepack-shell.1.1.1.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "message": "Пакет \"WindowsAPICodePack-Core 1.1.1\" был восстановлен с помощью \".NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1\", а не целевой платформы проекта \"net8.0-windows7.0\". Этот пакет может быть не полностью совместим с вашим проектом.",
+      "projectPath": "C:\\Users\\debie\\OneDrive\\Documents\\c#\\в работе\\dz\\dz1\\dz\\dz.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\debie\\OneDrive\\Documents\\c#\\в работе\\dz\\dz1\\dz\\dz.csproj",
+      "libraryId": "WindowsAPICodePack-Core",
+      "targetGraphs": [
+        "net8.0-windows7.0"
+      ]
+    },
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "message": "Пакет \"WindowsAPICodePack-Shell 1.1.1\" был восстановлен с помощью \".NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1\", а не целевой платформы проекта \"net8.0-windows7.0\". Этот пакет может быть не полностью совместим с вашим проектом.",
+      "projectPath": "C:\\Users\\debie\\OneDrive\\Documents\\c#\\в работе\\dz\\dz1\\dz\\dz.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\debie\\OneDrive\\Documents\\c#\\в работе\\dz\\dz1\\dz\\dz.csproj",
+      "libraryId": "WindowsAPICodePack-Shell",
+      "targetGraphs": [
+        "net8.0-windows7.0"
+      ]
+    }
+  ]
+}

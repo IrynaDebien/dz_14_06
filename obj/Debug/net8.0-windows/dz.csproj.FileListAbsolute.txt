@@ -1,0 +1,70 @@
+C:\Users\debie\OneDrive\Documents\c#\dz\bin\Debug\net8.0-windows\dz.exe
+C:\Users\debie\OneDrive\Documents\c#\dz\bin\Debug\net8.0-windows\dz.deps.json
+C:\Users\debie\OneDrive\Documents\c#\dz\bin\Debug\net8.0-windows\dz.runtimeconfig.json
+C:\Users\debie\OneDrive\Documents\c#\dz\bin\Debug\net8.0-windows\dz.dll
+C:\Users\debie\OneDrive\Documents\c#\dz\bin\Debug\net8.0-windows\dz.pdb
+C:\Users\debie\OneDrive\Documents\c#\dz\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\debie\OneDrive\Documents\c#\dz\obj\Debug\net8.0-windows\PagesViews\HomePage.g.cs
+C:\Users\debie\OneDrive\Documents\c#\dz\obj\Debug\net8.0-windows\PagesViews\Page1.g.cs
+C:\Users\debie\OneDrive\Documents\c#\dz\obj\Debug\net8.0-windows\PagesViews\Page2.g.cs
+C:\Users\debie\OneDrive\Documents\c#\dz\obj\Debug\net8.0-windows\PagesViews\Page3.g.cs
+C:\Users\debie\OneDrive\Documents\c#\dz\obj\Debug\net8.0-windows\PagesViews\Page4.g.cs
+C:\Users\debie\OneDrive\Documents\c#\dz\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\debie\OneDrive\Documents\c#\dz\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\debie\OneDrive\Documents\c#\dz\obj\Debug\net8.0-windows\dz_MarkupCompile.cache
+C:\Users\debie\OneDrive\Documents\c#\dz\obj\Debug\net8.0-windows\dz_MarkupCompile.lref
+C:\Users\debie\OneDrive\Documents\c#\dz\obj\Debug\net8.0-windows\App.baml
+C:\Users\debie\OneDrive\Documents\c#\dz\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\debie\OneDrive\Documents\c#\dz\obj\Debug\net8.0-windows\PagesViews\HomePage.baml
+C:\Users\debie\OneDrive\Documents\c#\dz\obj\Debug\net8.0-windows\PagesViews\Page1.baml
+C:\Users\debie\OneDrive\Documents\c#\dz\obj\Debug\net8.0-windows\PagesViews\Page2.baml
+C:\Users\debie\OneDrive\Documents\c#\dz\obj\Debug\net8.0-windows\PagesViews\Page3.baml
+C:\Users\debie\OneDrive\Documents\c#\dz\obj\Debug\net8.0-windows\PagesViews\Page4.baml
+C:\Users\debie\OneDrive\Documents\c#\dz\obj\Debug\net8.0-windows\dz.g.resources
+C:\Users\debie\OneDrive\Documents\c#\dz\obj\Debug\net8.0-windows\dz.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\debie\OneDrive\Documents\c#\dz\obj\Debug\net8.0-windows\dz.AssemblyInfoInputs.cache
+C:\Users\debie\OneDrive\Documents\c#\dz\obj\Debug\net8.0-windows\dz.AssemblyInfo.cs
+C:\Users\debie\OneDrive\Documents\c#\dz\obj\Debug\net8.0-windows\dz.csproj.CoreCompileInputs.cache
+C:\Users\debie\OneDrive\Documents\c#\dz\obj\Debug\net8.0-windows\dz.dll
+C:\Users\debie\OneDrive\Documents\c#\dz\obj\Debug\net8.0-windows\refint\dz.dll
+C:\Users\debie\OneDrive\Documents\c#\dz\obj\Debug\net8.0-windows\dz.pdb
+C:\Users\debie\OneDrive\Documents\c#\dz\obj\Debug\net8.0-windows\dz.genruntimeconfig.cache
+C:\Users\debie\OneDrive\Documents\c#\dz\obj\Debug\net8.0-windows\ref\dz.dll
+C:\Users\debie\OneDrive\Documents\c#\в работе\dz\dz1\dz\bin\Debug\net8.0-windows\dz.exe
+C:\Users\debie\OneDrive\Documents\c#\в работе\dz\dz1\dz\bin\Debug\net8.0-windows\dz.deps.json
+C:\Users\debie\OneDrive\Documents\c#\в работе\dz\dz1\dz\bin\Debug\net8.0-windows\dz.runtimeconfig.json
+C:\Users\debie\OneDrive\Documents\c#\в работе\dz\dz1\dz\bin\Debug\net8.0-windows\dz.dll
+C:\Users\debie\OneDrive\Documents\c#\в работе\dz\dz1\dz\bin\Debug\net8.0-windows\dz.pdb
+C:\Users\debie\OneDrive\Documents\c#\в работе\dz\dz1\dz\obj\Debug\net8.0-windows\PagesViews\Page1.baml
+C:\Users\debie\OneDrive\Documents\c#\в работе\dz\dz1\dz\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\debie\OneDrive\Documents\c#\в работе\dz\dz1\dz\obj\Debug\net8.0-windows\PagesViews\HomePage.g.cs
+C:\Users\debie\OneDrive\Documents\c#\в работе\dz\dz1\dz\obj\Debug\net8.0-windows\PagesViews\Page1.g.cs
+C:\Users\debie\OneDrive\Documents\c#\в работе\dz\dz1\dz\obj\Debug\net8.0-windows\PagesViews\Page2.g.cs
+C:\Users\debie\OneDrive\Documents\c#\в работе\dz\dz1\dz\obj\Debug\net8.0-windows\PagesViews\Page3.g.cs
+C:\Users\debie\OneDrive\Documents\c#\в работе\dz\dz1\dz\obj\Debug\net8.0-windows\PagesViews\Page4.g.cs
+C:\Users\debie\OneDrive\Documents\c#\в работе\dz\dz1\dz\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\debie\OneDrive\Documents\c#\в работе\dz\dz1\dz\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\debie\OneDrive\Documents\c#\в работе\dz\dz1\dz\obj\Debug\net8.0-windows\dz_MarkupCompile.cache
+C:\Users\debie\OneDrive\Documents\c#\в работе\dz\dz1\dz\obj\Debug\net8.0-windows\dz_MarkupCompile.lref
+C:\Users\debie\OneDrive\Documents\c#\в работе\dz\dz1\dz\obj\Debug\net8.0-windows\App.baml
+C:\Users\debie\OneDrive\Documents\c#\в работе\dz\dz1\dz\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\debie\OneDrive\Documents\c#\в работе\dz\dz1\dz\obj\Debug\net8.0-windows\PagesViews\HomePage.baml
+C:\Users\debie\OneDrive\Documents\c#\в работе\dz\dz1\dz\obj\Debug\net8.0-windows\PagesViews\Page2.baml
+C:\Users\debie\OneDrive\Documents\c#\в работе\dz\dz1\dz\obj\Debug\net8.0-windows\PagesViews\Page3.baml
+C:\Users\debie\OneDrive\Documents\c#\в работе\dz\dz1\dz\obj\Debug\net8.0-windows\PagesViews\Page4.baml
+C:\Users\debie\OneDrive\Documents\c#\в работе\dz\dz1\dz\obj\Debug\net8.0-windows\dz.g.resources
+C:\Users\debie\OneDrive\Documents\c#\в работе\dz\dz1\dz\obj\Debug\net8.0-windows\dz.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\debie\OneDrive\Documents\c#\в работе\dz\dz1\dz\obj\Debug\net8.0-windows\dz.AssemblyInfoInputs.cache
+C:\Users\debie\OneDrive\Documents\c#\в работе\dz\dz1\dz\obj\Debug\net8.0-windows\dz.AssemblyInfo.cs
+C:\Users\debie\OneDrive\Documents\c#\в работе\dz\dz1\dz\obj\Debug\net8.0-windows\dz.csproj.CoreCompileInputs.cache
+C:\Users\debie\OneDrive\Documents\c#\в работе\dz\dz1\dz\obj\Debug\net8.0-windows\dz.dll
+C:\Users\debie\OneDrive\Documents\c#\в работе\dz\dz1\dz\obj\Debug\net8.0-windows\refint\dz.dll
+C:\Users\debie\OneDrive\Documents\c#\в работе\dz\dz1\dz\obj\Debug\net8.0-windows\dz.pdb
+C:\Users\debie\OneDrive\Documents\c#\в работе\dz\dz1\dz\obj\Debug\net8.0-windows\dz.genruntimeconfig.cache
+C:\Users\debie\OneDrive\Documents\c#\в работе\dz\dz1\dz\obj\Debug\net8.0-windows\ref\dz.dll
+C:\Users\debie\OneDrive\Documents\c#\в работе\dz\dz1\dz\bin\Debug\net8.0-windows\Microsoft.WindowsAPICodePack.dll
+C:\Users\debie\OneDrive\Documents\c#\в работе\dz\dz1\dz\bin\Debug\net8.0-windows\Microsoft.WindowsAPICodePack.Shell.dll
+C:\Users\debie\OneDrive\Documents\c#\в работе\dz\dz1\dz\obj\Debug\net8.0-windows\dz.csproj.AssemblyReference.cache
+C:\Users\debie\OneDrive\Documents\c#\в работе\dz\dz1\dz\obj\Debug\net8.0-windows\PagesViews\Page5.baml
+C:\Users\debie\OneDrive\Documents\c#\в работе\dz\dz1\dz\obj\Debug\net8.0-windows\PagesViews\Page5.g.cs
+C:\Users\debie\OneDrive\Documents\c#\в работе\dz\dz1\dz\obj\Debug\net8.0-windows\dz.csproj.Up2Date

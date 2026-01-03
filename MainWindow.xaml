@@ -1,0 +1,36 @@
+﻿<Window x:Class="dz.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:dz.PagesViews"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <!-- Меню: 20% -->
+            <ColumnDefinition Width="2*"/>
+            <!-- Содержимое: 80% -->
+            <ColumnDefinition Width="8*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- Левое меню -->
+        <StackPanel Grid.Column="0" Background="#EEE">
+            <TextBlock Text="Меню" FontWeight="Bold" FontSize="16" Margin="10 10 10 0"/>
+            <Button Content="Главная" Click="BtnHome_Click" Margin="10 2"/>
+            <Button Content="Кнопка 1" Click="Btn1_Click" Margin="10 2"/>
+            <Button Content="Кнопка 2" Click="Btn2_Click" Margin="10 2"/>
+            <Button Content="Кнопка 3" Click="Btn3_Click" Margin="10 2"/>
+            <Button Content="Кнопка 4" Click="Btn4_Click" Margin="10 2"/>
+            <Button Content="Кнопка 5" Click="Btn5_Click" Margin="10 2"/>
+        </StackPanel>
+
+        <!-- Центральное содержимое -->
+        <Frame x:Name="MainFrame"
+           Grid.Column="1"
+           NavigationUIVisibility="Hidden"
+           JournalOwnership="OwnsJournal"/>
+
+    </Grid>
+
+</Window>
